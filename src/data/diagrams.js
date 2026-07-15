@@ -1,0 +1,86 @@
+export const diagrams = [
+  {
+    id: "activity-diagram-alur-mulai-aplikasi",
+    title: "Activity Diagram Alur Mulai Aplikasi",
+    category: "Activity Diagram",
+    description: "Diagram aktivitas yang menggambarkan alur proses dari awal membuka aplikasi hingga siap digunakan.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/activity-diagram-alur-mulai-aplikasi.svg",
+  },
+  {
+    id: "arsitektur-sistem",
+    title: "Arsitektur Sistem",
+    category: "Architecture",
+    description: "Gambaran level tinggi dari infrastruktur cloud, server, dan integrasi antar layanan.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/arsitektur-sistem.svg",
+  },
+  {
+    id: "class-diagram-admin-panel",
+    title: "Class Diagram Admin Panel",
+    category: "Class Diagram",
+    description: "Struktur kelas dan relasi untuk komponen pada antarmuka panel admin.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/class-diagram-admin-panel.svg",
+  },
+  {
+    id: "class-diagram-backend",
+    title: "Class Diagram Backend",
+    category: "Class Diagram",
+    description: "Struktur kelas, model, dan relasi data pada sisi server (backend).",
+    filename: "https://capstone-image.furqonaugust.site/diagram/class-diagram-backend.svg",
+  },
+  {
+    id: "class-diagram-flutter",
+    title: "Class Diagram Flutter",
+    category: "Class Diagram",
+    description: "Struktur komponen dan kelas untuk aplikasi mobile berbasis Flutter.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/class-diagram-flutter.svg",
+  },
+  {
+    id: "erd",
+    title: "Entity Relationship Diagram (ERD)",
+    category: "Database",
+    description: "Struktur tabel database beserta relasi antar entitas dalam sistem.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/erd.svg",
+  },
+  {
+    id: "flowchart-alur-machine-learning",
+    title: "Flowchart Alur Machine Learning",
+    category: "Flowchart",
+    description: "Alur proses sistem dalam mengolah data, melatih model, hingga tahap inferensi klasifikasi.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/flowchart-alur-machine-learning.svg",
+  },
+  {
+    id: "flowchart-game",
+    title: "Flowchart Game",
+    category: "Flowchart",
+    description: "Alur logika dan aturan bermain pada sistem permainan dalam aplikasi.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/flowchart-game.svg"
+  },
+  {
+    id: "sequence-diagram-hasil-dan-perhitungan-skor",
+    title: "Sequence Diagram Perhitungan Skor",
+    category: "Sequence Diagram",
+    description: "Urutan komunikasi antar objek/layanan ketika menghitung dan menyimpan skor akhir pengguna.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/sequence-diagram-hasil-dan-perhitungan-skor.svg",
+  },
+  {
+    id: "sequence-diagram-login-pengguna",
+    title: "Sequence Diagram Login Pengguna",
+    category: "Sequence Diagram",
+    description: "Urutan interaksi dari klien ke server untuk proses autentikasi dan validasi login.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/sequence-diagram-login-pengguna.svg",
+  },
+  {
+    id: "sequence-diagram-menggambar-dan-klasifikasi",
+    title: "Sequence Diagram Klasifikasi Gambar",
+    category: "Sequence Diagram",
+    description: "Alur komunikasi dari klien yang mengirimkan data gambar ke ML service untuk di-klasifikasi.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/sequence-diagram-menggambar-dan-klasifikasi.svg",
+  },
+  {
+    id: "usecase-diagram",
+    title: "Usecase Diagram",
+    category: "Usecase Diagram",
+    description: "Representasi aktor dan berbagai fungsionalitas yang dapat mereka lakukan di sistem.",
+    filename: "https://capstone-image.furqonaugust.site/diagram/usecase-diagram.svg",
+  }
+];
