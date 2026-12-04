@@ -1,3 +1,3 @@
 export const STORAGE_CONFIG = {
-  baseUrl: "https://capstone-image.furqonaugust.site/diagram"
+  baseUrl: "https://files.furqonaugust.id/diagram"
 };

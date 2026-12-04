@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { PawPrint, Image as ImageIcon } from 'lucide-react';
 
-const Home = () => {
+const DocsHome = () => {
   return (
     <div className="relative flex flex-col items-center justify-center min-h-[calc(100vh-80px)] px-4 py-16 text-center overflow-hidden">
       
@@ -52,4 +52,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default DocsHome;
