@@ -17,6 +17,7 @@
   --color-blue-800: #185abc;
   --color-blue-900: #174ea6;
   
+  --font-heading: "Baloo 2", "Nunito", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
